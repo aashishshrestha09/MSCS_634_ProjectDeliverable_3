@@ -94,11 +94,12 @@ The **Apriori algorithm** was applied to UK transactions to discover meaningful 
 ```
 MSCS_634_ProjectDeliverable_3/
 ├── OnlineRetail.ipynb      # Jupyter Notebook with all code, visualizations, and analysis
-├── OnlineRetail.csv         # UCI Online Retail dataset
 ├── README.md                # This file - project summary and insights
 ├── requirements.txt         # Python package dependencies
 └── .gitignore               # Git ignore rules
 ```
+
+> **Note:** The `OnlineRetail.csv` dataset is not included in the repository due to its size. Download it from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/online+retail) and place it in the project root before running the notebook.
 
 ---
 
