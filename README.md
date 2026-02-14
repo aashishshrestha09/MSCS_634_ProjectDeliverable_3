@@ -37,12 +37,12 @@ K-Means clustering on RFM features segmented **3,564 customers** into 4 distinct
 
 Identified customer segments:
 
-| Cluster | Size          | Recency  | Frequency   | Monetary | Segment Label                                  |
-| ------- | ------------- | -------- | ----------- | -------- | ---------------------------------------------- |
-| 0       | 1,157 (32.5%) | 200 days | 1.4 orders  | £468     | 💤 Hibernating - lapsed, low-spend             |
-| 1       | 2,310 (64.8%) | 43 days  | 3.6 orders  | £1,381   | 🏆 Core Customers - recent, moderate spend     |
-| 2       | 6 (0.2%)      | 10 days  | 49.7 orders | £138,538 | 🏆 VIP Champions - ultra-high value            |
-| 3       | 91 (2.6%)     | 20 days  | 26.8 orders | £16,070  | 🏆 High-Value Loyalists - frequent, high spend |
+| Cluster | Size          | Recency  | Frequency   | Monetary | Segment Label                                         |
+| ------- | ------------- | -------- | ----------- | -------- | ----------------------------------------------------- |
+| 0       | 1,157 (32.5%) | 200 days | 1.4 orders  | £468     | [Inactive] Hibernating - lapsed, low-spend            |
+| 1       | 2,310 (64.8%) | 43 days  | 3.6 orders  | £1,381   | [Premium] Core Customers - recent, moderate spend     |
+| 2       | 6 (0.2%)      | 10 days  | 49.7 orders | £138,538 | [Premium] VIP Champions - ultra-high value            |
+| 3       | 91 (2.6%)     | 20 days  | 26.8 orders | £16,070  | [Premium] High-Value Loyalists - frequent, high spend |
 
 ### 3. Association Rule Mining - Co-Purchase Patterns
 
